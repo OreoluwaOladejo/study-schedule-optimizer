@@ -1,0 +1,18 @@
+Type,Day,Start Time,End Time,Subject,Hours
+Scheduled,Monday,09:00,11:00,Programming,2
+Scheduled,Tuesday,09:00,11:00,Programming,2
+Scheduled,Wednesday,10:00,12:00,Programming,2
+Scheduled,Thursday,09:00,11:00,Programming,2
+Scheduled,Friday,09:00,11:00,Programming,2
+Scheduled,Monday,14:00,16:00,Mathematics,2
+Scheduled,Tuesday,14:00,16:00,Mathematics,2
+Scheduled,Wednesday,15:00,17:00,Mathematics,2
+Scheduled,Thursday,14:00,16:00,Mathematics,2
+Scheduled,Friday,14:00,16:00,Database Systems,2
+Scheduled,Saturday,10:00,12:00,Database Systems,2
+Scheduled,Sunday,12:00,14:00,Database Systems,2
+Scheduled,Saturday,15:00,17:00,Statistics,2
+Unscheduled,,,,Database Systems,1.0
+Unscheduled,,,,Statistics,4.0
+Unscheduled,,,,Economics,5.0
+Unscheduled,,,,Computer Networks,4.0
